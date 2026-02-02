@@ -6,8 +6,8 @@ Duração prevista: 60 min
 a) Sessões Gestor + Equipa Cultura de Feedback
 Apresentação do resultado dos questionários de autoanálise preenchido pelos colaboradores (Momento 0 dos grupos referentes aos colaboradores) comparando com o resultado da Visão Sistémica (momento 0 dos Gestores) .
 Duração Prevista: 60 min
-b) Acompanhamento pela Equipa da Cultura de Feedback:
-Análise dos resultados das sessões de Feedback Gestor + colaborador com foco nos planos de ações e resultados acordados com os colaboradores.
+b) Acompanhamento do Plano de Ação ->Equipa da Cultura de Feedback e Gestor:
+Análise dos resultados das sessões de Feedback Gestor + colaborador com foco nos planos de ações e resultados acordados com os colaboradores. O responsáável principal pelo acompanhamento do Plano de Ação é do Gestor, com o apoio da Equipa do Projeto.
 
 # 3. Momento 2 (mês 6)
 a) Aplicação de questionário para medirmos novamente a visão Sistemica da Equipa por parte do Gestor.

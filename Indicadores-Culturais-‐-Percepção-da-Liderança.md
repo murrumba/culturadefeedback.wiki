@@ -38,7 +38,7 @@ Observa-se quando:
 
 💡 A liderança eficaz usa as cadências para orientar o fluxo, aprender com o sistema e remover impedimentos
 
-* 5. Exposição de Problemas e Apoio à Equipa
+# 5. Exposição de Problemas e Apoio à Equipa
 
 Mede se a liderança cria um ambiente onde problemas podem emergir sem medo.
 

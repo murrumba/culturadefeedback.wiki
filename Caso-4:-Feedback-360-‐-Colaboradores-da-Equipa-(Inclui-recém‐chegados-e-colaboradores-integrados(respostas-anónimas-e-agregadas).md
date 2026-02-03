@@ -1,5 +1,5 @@
 # 1) Momento 0 - (mês 0)
-Medição da perceção da liderança pela equipa (Feedback 360º): Aplicação de questionário estruturado, respondido pelos colaboradores da equipa, com foco em práticas de liderança que impactam o fluxo de trabalho:
+Medição da perceção da liderança pela equipa (Feedback 360º): Aplicação de questionário estruturado, baseado em 6 (seis) indicadores culturais focados em análise de percepção de liderança, respondido pelos **colaboradores de cada equipa referentes ao seu Gestor**, com foco em práticas de liderança que impactam o fluxo de trabalho:
 * Respostas anónimas e agregadas; 
 * Avaliação do sistema de liderança, não da pessoa; 
 * Indicadores culturais alinhados com Kanban; 

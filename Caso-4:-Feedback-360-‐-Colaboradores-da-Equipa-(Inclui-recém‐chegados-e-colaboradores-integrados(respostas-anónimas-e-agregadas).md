@@ -13,8 +13,10 @@ Medição da perceção da liderança pela equipa (Feedback 360º): Aplicação 
 * Análise dos resultados com foco nos planos de ações e resultados acordados com os colaboradores;
 * Acompanhamento da Equipa da Cultura de Feedback;
 
-# 3) Momento 2 
+# 3) Momento 2 (mês 6)
 Nova recolha do Feedback 360 para avaliar evolução das práticas de liderança:
 * Comparação de resultados;
 * Avaliação do impacto das ações implementadas;
 * Plano de ação para aprendizagem contínua
+
+Os ciclos repetem-se durante o ano.
